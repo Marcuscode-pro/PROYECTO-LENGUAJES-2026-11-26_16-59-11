@@ -3,7 +3,7 @@ using UnityEngine;
 public class PlayerMovement : MonoBehaviour
 {
     public float velocidad = 6f;
-    public float jumpforce = 12f;
+    public float jumpforce = 4f;
 
     public Transform groundCheck;
     public LayerMask groundLayer;
@@ -26,9 +26,9 @@ public class PlayerMovement : MonoBehaviour
         
 
         if (moveInput> 0) 
-        transform.localScale = new Vector3(2, 2, 2);
+        transform.localScale = new Vector3(1, 1, 1);
         else if (moveInput < 0) 
-        transform.localScale = new Vector3(-2, 2, 2);
+        transform.localScale = new Vector3(-1, 1, 1);
 
         isGrounded = Physics2D.OverlapCircle(groundCheck.position, 0.2f, groundLayer);
 
@@ -38,6 +38,7 @@ public class PlayerMovement : MonoBehaviour
 
         }
         animator.SetBool("isJumping", !isGrounded);
+        animator.SetBool("isRunning", moveInput != 0);
     }
 
     void FixedUpdate()
