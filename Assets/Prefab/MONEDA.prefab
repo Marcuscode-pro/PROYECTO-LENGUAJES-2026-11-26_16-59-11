@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1863612817533049292}
   - component: {fileID: 740512309112894224}
   - component: {fileID: -2577354102536416859}
+  - component: {fileID: 6974988968808216318}
   m_Layer: 0
   m_Name: MONEDA
   m_TagString: Untagged
@@ -142,3 +143,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 79d48172dc157c34ea35eb90cc1df494, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Moneda
+--- !u!114 &6974988968808216318
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8011167787360872717}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 861e2e3a100a3bc49a7fd23e46f5dc92, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Collectible
+  points: 10
+  collectSound: {fileID: 8300000, guid: 98ba5a89676c1fc43aa7375011b3ceba, type: 3}
